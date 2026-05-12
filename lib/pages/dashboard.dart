@@ -49,7 +49,7 @@ class DashboardPage extends StatelessWidget {
       "title": "Pertemuan 8",
       "icon": Icons.eight_k_rounded,
       "color": Color.fromARGB(255, 255, 255, 255),
-      "page": AutocompletePage(),
+      "page": AutocompletespinPage(),
     },
   ];
 
